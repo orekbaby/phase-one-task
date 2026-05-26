@@ -1,0 +1,12 @@
+[
+    null,
+    123,
+    "random string",
+      {
+        "id":25,
+        "title":"Valid task among weird values",
+        "completed":true
+      },
+      [],
+      {}
+    ]

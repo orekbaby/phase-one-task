@@ -1,0 +1,20 @@
+[
+    {
+      "id":"10",
+      "title":"Broken task type",
+      "completed":true
+    },
+    {
+      "title":"Missing id",
+      "completed":false
+    },
+    {
+      "id":12,
+      "completed":true
+    },
+    {
+      "id":13,
+      "title":"Wrong completed type",
+      "completed":"yes"
+    }
+  ]

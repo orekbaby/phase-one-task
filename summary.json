@@ -1,0 +1,298 @@
+{
+  "processedAt": "2026-05-26T10:59:45.375Z",
+  "tasksDirectory": "/home/claude/task-processor/tasks",
+  "totalFilesFound": 10,
+  "filesSuccessfullyRead": 8,
+  "filesWithErrors": 1,
+  "emptyFiles": 1,
+  "totalItemsEncountered": 31,
+  "validTasksCount": 21,
+  "invalidTasksCount": 10,
+  "completedTasksCount": 12,
+  "pendingTasksCount": 9,
+  "duplicateIdsDetected": [
+    1
+  ],
+  "fileResults": [
+    {
+      "file": "tasks-1.json",
+      "status": "success",
+      "validTasks": [
+        {
+          "id": 1,
+          "title": "Fix authentication bug",
+          "completed": true
+        },
+        {
+          "id": 2,
+          "title": "Implement forgot password",
+          "completed": false
+        },
+        {
+          "id": 3,
+          "title": "Refactor navbar component",
+          "completed": true
+        }
+      ],
+      "invalidCount": 0
+    },
+    {
+      "file": "tasks-2.json",
+      "status": "success",
+      "validTasks": [
+        {
+          "id": 4,
+          "title": "Optimize image loading",
+          "completed": false
+        },
+        {
+          "id": 5,
+          "title": "Setup CI/CD pipeline",
+          "completed": true
+        },
+        {
+          "id": 6,
+          "title": "Write unit tests",
+          "completed": false
+        }
+      ],
+      "invalidCount": 0
+    },
+    {
+      "file": "tasks-3.json",
+      "status": "success",
+      "validTasks": [
+        {
+          "id": 7,
+          "title": "Implement notifications",
+          "completed": true
+        },
+        {
+          "id": 8,
+          "title": "Add analytics dashboard",
+          "completed": false
+        },
+        {
+          "id": 9,
+          "title": "Improve accessibility",
+          "completed": true
+        }
+      ],
+      "invalidCount": 0
+    },
+    {
+      "file": "tasks-duplicate-ids.json",
+      "status": "success",
+      "validTasks": [
+        {
+          "id": 1,
+          "title": "Duplicate existing ID",
+          "completed": false
+        },
+        {
+          "id": 26,
+          "title": "Unique task",
+          "completed": true
+        }
+      ],
+      "invalidCount": 0
+    },
+    {
+      "file": "tasks-empty.json",
+      "status": "empty",
+      "validTasks": [],
+      "invalidCount": 0
+    },
+    {
+      "file": "tasks-invalid-shape.json",
+      "status": "success",
+      "validTasks": [],
+      "invalidCount": 4
+    },
+    {
+      "file": "tasks-large.json",
+      "status": "success",
+      "validTasks": [
+        {
+          "id": 18,
+          "title": "Task 18",
+          "completed": true
+        },
+        {
+          "id": 19,
+          "title": "Task 19",
+          "completed": false
+        },
+        {
+          "id": 20,
+          "title": "Task 20",
+          "completed": true
+        },
+        {
+          "id": 21,
+          "title": "Task 21",
+          "completed": false
+        },
+        {
+          "id": 22,
+          "title": "Task 22",
+          "completed": true
+        },
+        {
+          "id": 23,
+          "title": "Task 23",
+          "completed": false
+        },
+        {
+          "id": 24,
+          "title": "Task 24",
+          "completed": true
+        }
+      ],
+      "invalidCount": 0
+    },
+    {
+      "file": "tasks-malformed.json",
+      "status": "error",
+      "validTasks": [],
+      "invalidCount": 0,
+      "error": "Malformed JSON — Expected double-quoted property name in JSON at position 94 (line 6 column 1)"
+    },
+    {
+      "file": "tasks-partial-valid.json",
+      "status": "success",
+      "validTasks": [
+        {
+          "id": 14,
+          "title": "Implement dark mode",
+          "completed": true
+        },
+        {
+          "id": 15,
+          "title": "Fix mobile responsiveness",
+          "completed": false
+        }
+      ],
+      "invalidCount": 1
+    },
+    {
+      "file": "tasks-weird-values.json",
+      "status": "success",
+      "validTasks": [
+        {
+          "id": 25,
+          "title": "Valid task among weird values",
+          "completed": true
+        }
+      ],
+      "invalidCount": 5
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Fix authentication bug",
+      "completed": true
+    },
+    {
+      "id": 2,
+      "title": "Implement forgot password",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Refactor navbar component",
+      "completed": true
+    },
+    {
+      "id": 4,
+      "title": "Optimize image loading",
+      "completed": false
+    },
+    {
+      "id": 5,
+      "title": "Setup CI/CD pipeline",
+      "completed": true
+    },
+    {
+      "id": 6,
+      "title": "Write unit tests",
+      "completed": false
+    },
+    {
+      "id": 7,
+      "title": "Implement notifications",
+      "completed": true
+    },
+    {
+      "id": 8,
+      "title": "Add analytics dashboard",
+      "completed": false
+    },
+    {
+      "id": 9,
+      "title": "Improve accessibility",
+      "completed": true
+    },
+    {
+      "id": 1,
+      "title": "Duplicate existing ID",
+      "completed": false
+    },
+    {
+      "id": 26,
+      "title": "Unique task",
+      "completed": true
+    },
+    {
+      "id": 18,
+      "title": "Task 18",
+      "completed": true
+    },
+    {
+      "id": 19,
+      "title": "Task 19",
+      "completed": false
+    },
+    {
+      "id": 20,
+      "title": "Task 20",
+      "completed": true
+    },
+    {
+      "id": 21,
+      "title": "Task 21",
+      "completed": false
+    },
+    {
+      "id": 22,
+      "title": "Task 22",
+      "completed": true
+    },
+    {
+      "id": 23,
+      "title": "Task 23",
+      "completed": false
+    },
+    {
+      "id": 24,
+      "title": "Task 24",
+      "completed": true
+    },
+    {
+      "id": 14,
+      "title": "Implement dark mode",
+      "completed": true
+    },
+    {
+      "id": 15,
+      "title": "Fix mobile responsiveness",
+      "completed": false
+    },
+    {
+      "id": 25,
+      "title": "Valid task among weird values",
+      "completed": true
+    }
+  ]
+}
